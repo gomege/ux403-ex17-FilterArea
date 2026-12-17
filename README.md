@@ -386,7 +386,7 @@ One exercise per repository, so `main` is enough.
 - ✅ backend pushed with abapGit
 - ✅ Fiori Elements app generated, cleaned and validated
 - ✅ visual filter and value help added and tested live
-- [ ] deployed and tested in the sandbox
+- ✅ deployed and tested in the sandbox (17.12.2026)
 
 ---
 
@@ -405,6 +405,7 @@ One exercise per repository, so `main` is enough.
 - **Wrong floorplan from the generator (Ex17, 17.12.2026):** the app came out as a *List Report Page V2* (`sap.suite.ui.generic.template.ListReport`, `ResponsiveTable`, `@sap/generator-fiori:lrop`). All other files matched Ex16, so `manifest.json` was set to the Ex16 ALP block (`AnalyticalListPage`, `AnalyticalTable`, qualifier `Default`, auto hide, no smart variant management, single select, `archeType` `analytical`) instead of regenerating; template name in `.appGenInfo.json` and the app `README.md` adjusted. Check `sourceTemplate.id` (`…:alp`) right after generation.
 - **No MCP function for value lists (Ex17):** for this OData V2 ALP, `fiori-mcp` `list_functionality` offers only manifest settings and V4 building blocks, nothing for `Common.ValueList`. Steps 8 and 9 were written directly into `webapp/annotations/annotation.xml`, checked against `search_docs` (*Enhancing ValueList Annotations with PresentationVariantQualifier to Enable Visual Filters*), then validated with `run_manifest_validation` and `run_ui5_linter`.
 - **Live reload:** with `start-mock` or `start-personal` running, changes to `annotation.xml` show up in the browser without a restart.
+- **Deploy without prompts:** `fiori deploy` waits for a confirmation, which a non-interactive shell cannot give; `npx fiori deploy --config ui5-deploy.personal.yaml --testMode true --yes` (then without `--testMode`) runs through. Credentials stored on the machine were used, so no login was asked. `localService/` is deployed too, as in Ex16 (the build uses `ui5.yaml` without excludes).
 
 ---
 
