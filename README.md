@@ -379,12 +379,12 @@ One exercise per repository, so `main` is enough.
 - ✅ repository created; conventions, `.abapgit.xml` and `.gitignore` copied from Ex16
 - ✅ Claude Code files protected by local Git hooks
 - ✅ backend source prepared (steps 2–3) and local annotations prepared (steps 8–9)
-- [ ] names and app ID confirmed
-- [ ] checklist *Before Scaffolding* completed
-- [ ] backend objects created and activated (company sandbox)
-- [ ] service registered as local object and verified
-- [ ] backend pushed with abapGit
-- [ ] Fiori Elements app generated, cleaned and validated
+- ✅ names and app ID confirmed
+- ✅ checklist *Before Scaffolding* completed
+- ✅ backend objects created and activated (company sandbox)
+- ✅ service registered as local object and verified
+- ✅ backend pushed with abapGit
+- ✅ Fiori Elements app generated, cleaned and validated
 - [ ] visual filter and value help added and tested live
 - [ ] deployed and tested in the sandbox
 
@@ -402,6 +402,7 @@ One exercise per repository, so `main` is enough.
 - **`ui5lint` asks for manifest version 2** (`no-outdated-manifest-version`): accepted in Ex15 and Ex16 for OData V2 Fiori Elements apps; no `ui5lint --fix`.
 - **abapGit staging (Ex16):** if the service registration lands in the abapGit package, `SICF`, `IWSG` and a second `SUSH` are pushed, and the `SICF` file name contains system ID and client. Check the staging list before the first push and decide: `$TMP` (repository stays public) or keep it in the transport (repository private, as Ex16).
 - **Empty ALP filter area (Ex16):** without `@UI.selectionField` or a visual filter the filter bar only shows *Adapt Filters* / *Go*.
+- **Wrong floorplan from the generator (Ex17, 17.12.2026):** the app came out as a *List Report Page V2* (`sap.suite.ui.generic.template.ListReport`, `ResponsiveTable`, `@sap/generator-fiori:lrop`). All other files matched Ex16, so `manifest.json` was set to the Ex16 ALP block (`AnalyticalListPage`, `AnalyticalTable`, qualifier `Default`, auto hide, no smart variant management, single select, `archeType` `analytical`) instead of regenerating; template name in `.appGenInfo.json` and the app `README.md` adjusted. Check `sourceTemplate.id` (`…:alp`) right after generation.
 
 ---
 
