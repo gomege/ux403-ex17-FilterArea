@@ -65,16 +65,16 @@ This repository is **independent**: no shared Git history, no submodule, no shar
 
 ### In the company sandbox (office network)
 
-- [ ] **Ex16 works.** `ZCDS_UX403_ALP_00` is active and its service returns data (the cube `SEPM_P_SalesOrderItemCube` is then known to work).
-- [ ] **Names are free.** No `ZCDS_UX403_ALPF_00`, SQL view `ZCDSUX403ALPF00` or package `ZCODE_GIT_UX403_EX17_ALPF` exists yet.
-- [ ] **Gateway system alias** for the service registration (same as for Ex16).
-- [ ] **SAPUI5 version** of the sandbox (1.136 for Ex15; check whether it is unchanged).
-- [ ] **Local package `$ZCODE_UX403_UI`** exists.
+- ✅ **Ex16 works.** `ZCDS_UX403_ALP_00` is active and its service returns data (the cube `SEPM_P_SalesOrderItemCube` is then known to work).
+- ✅ **Names are free.** No `ZCDS_UX403_ALPF_00`, SQL view `ZCDSUX403ALPF00` or package `ZCODE_GIT_UX403_EX17_ALPF` exists yet.
+- ✅ **Gateway system alias** for the service registration (same as for Ex16).
+- ✅ **SAPUI5 version** of the sandbox (1.136 for Ex15; check whether it is unchanged).
+- ✅ **Local package `$ZCODE_UX403_UI`** exists.
 
 ### On the working computer
 
-- [ ] Repository cloned, local Claude Code files in place, claude-git-guard installed.
-- [ ] Node.js 22.13 or newer; Fiori MCP and UI5 MCP servers registered for this folder (local scope is per folder).
+- ✅ Repository cloned, local Claude Code files in place, claude-git-guard installed.
+- ✅ Node.js 22.13 or newer; Fiori MCP and UI5 MCP servers registered for this folder (local scope is per folder).
 
 ---
 
