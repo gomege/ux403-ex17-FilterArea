@@ -385,7 +385,7 @@ One exercise per repository, so `main` is enough.
 - ✅ service registered as local object and verified
 - ✅ backend pushed with abapGit
 - ✅ Fiori Elements app generated, cleaned and validated
-- [ ] visual filter and value help added and tested live
+- ✅ visual filter and value help added and tested live
 - [ ] deployed and tested in the sandbox
 
 ---
@@ -403,6 +403,8 @@ One exercise per repository, so `main` is enough.
 - **abapGit staging (Ex16):** if the service registration lands in the abapGit package, `SICF`, `IWSG` and a second `SUSH` are pushed, and the `SICF` file name contains system ID and client. Check the staging list before the first push and decide: `$TMP` (repository stays public) or keep it in the transport (repository private, as Ex16).
 - **Empty ALP filter area (Ex16):** without `@UI.selectionField` or a visual filter the filter bar only shows *Adapt Filters* / *Go*.
 - **Wrong floorplan from the generator (Ex17, 17.12.2026):** the app came out as a *List Report Page V2* (`sap.suite.ui.generic.template.ListReport`, `ResponsiveTable`, `@sap/generator-fiori:lrop`). All other files matched Ex16, so `manifest.json` was set to the Ex16 ALP block (`AnalyticalListPage`, `AnalyticalTable`, qualifier `Default`, auto hide, no smart variant management, single select, `archeType` `analytical`) instead of regenerating; template name in `.appGenInfo.json` and the app `README.md` adjusted. Check `sourceTemplate.id` (`…:alp`) right after generation.
+- **No MCP function for value lists (Ex17):** for this OData V2 ALP, `fiori-mcp` `list_functionality` offers only manifest settings and V4 building blocks, nothing for `Common.ValueList`. Steps 8 and 9 were written directly into `webapp/annotations/annotation.xml`, checked against `search_docs` (*Enhancing ValueList Annotations with PresentationVariantQualifier to Enable Visual Filters*), then validated with `run_manifest_validation` and `run_ui5_linter`.
+- **Live reload:** with `start-mock` or `start-personal` running, changes to `annotation.xml` show up in the browser without a restart.
 
 ---
 
